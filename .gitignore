@@ -1,0 +1,13 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+src-tauri/target/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.log
+
+# Temporary test/conversion artifacts
+*.sqlite3
+*.sqlite3-journal
